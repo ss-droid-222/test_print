@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple Hello World webpage.">
+  <title>Hello World</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      box-sizing: border-box;
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: 1.5rem;
+      place-items: center;
+      background: #f4f6fb;
+      color: #172b4d;
+    }
+
+    main {
+      max-width: 40rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 0;
+      font-size: 1.125rem;
+      line-height: 1.6;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #101828;
+        color: #f4f6fb;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello World!</h1>
+    <p>Welcome to your first webpage.</p>
+  </main>
+</body>
+</html>
